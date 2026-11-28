@@ -68,7 +68,6 @@ class _LoginPageState extends State<LoginPage> {
                   textAlign: TextAlign.center,
                   style: GoogleFonts.poppins(),
                 ),
-
                 Image.network(
                   'https://png.pngtree.com/png-vector/20221124/ourmid/pngtree-recruitment-job-for-social-media-admin-png-image_6478542.png',
                   height: 200,
